@@ -1,0 +1,8 @@
+{
+  "name": "THE ROYAL STUDIO",
+  "description": "A luxury international hair, beauty, bridal, and spa salon demonstration showcase featuring obsidian and champagne gold editorial design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
